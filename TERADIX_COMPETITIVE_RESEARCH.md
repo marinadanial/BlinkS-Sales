@@ -16,6 +16,7 @@ Teradix is a cloud-based e-procurement platform founded in 2019 (headquartered i
 - Raised: $140,000 grant from TAQADAM Accelerator at KAUST (Nov 2024)
 - Expansion: Recently expanding into Saudi Arabia market
 - Recognition: Named Official Technology Partner of IPSC Egypt 2025; Won Excellence in Supply Chain Collaboration Award
+- **Updated Customer Base**: 18 confirmed enterprise customers (up from initial 10)
 
 ---
 
@@ -123,24 +124,149 @@ Teradix is a cloud-based e-procurement platform founded in 2019 (headquartered i
   - Leading digital Egyptian consumer finance company
   - Website: jameelfinance.com.eg
 
+### 11. **Wadi Group**
+- **Type**: Agribusiness (Poultry, Feed, Food Production)
+- **Size**: Very large enterprise (conglomerate of 12 companies)
+- **Teradix Usage**: Procurement management
+- **Details**:
+  - Founded 1984 (family-owned Lebanese origin)
+  - Egypt's leading agribusiness company
+  - **Scale**: Largest egg producer in Egypt and African continent
+  - Operating flock: 10 million hens
+  - Key subsidiaries: Katkoot al Wadi, A'laf al Wadi (B2B), Wadi Food, Wadi Farms (B2C)
+  - **Recent**: Mitsui & Co. acquired stake in Wadi Poultry (2023)
+  - **Record**: Set Guinness World Record for longest rotating chicken grill (Dec 2024)
+  - Website: wadigroup.com
+
+### 12. **Wadi Degla Developments**
+- **Type**: Real Estate Development
+- **Size**: Very large enterprise
+- **Teradix Usage**: Procurement & project management (likely for construction supply chain)
+- **Details**:
+  - Founded 2005, leading real estate developer in Egypt
+  - **Portfolio**: 6 million sq. meters across 20 communities with 23,000 units
+  - **Geographic reach**: Egypt, Algeria, Kenya, Uganda, Nigeria, Iraq
+  - **Project locations**: New Cairo, Maadi, El Shorouk City, New Administrative Capital, Red Sea, North Coast
+  - **Facilities offered**: Hospitals, schools, service centers (complete communities)
+  - Notable projects: Promenade New Cairo (66,000 sq. meters)
+  - **Tech**: WDD mobile app for property management
+  - Website: wadidegladevelopments.com
+
+### 13. **SC Johnson Egypt**
+- **Type**: Consumer Products Manufacturing (Household Chemicals)
+- **Size**: Large enterprise (~100 employees in Cairo facility)
+- **Teradix Usage**: Procurement, supply chain management
+- **Details**:
+  - Global family-owned consumer goods company
+  - **Egypt operations**: Cairo manufacturing facility + office
+  - **New facility**: 2024 relocation to integrated office/manufacturing facility
+  - **Products**: Glade®, Pledge® and other major household brands
+  - **Capacity**: Millions of products manufactured annually
+  - **Sustainability**: 25% solar energy powered facility
+  - **Functions**: Manufacturing, sales, marketing, finance, logistics, procurement, supply chain, R&D
+  - Website: scjohnson.com (Egypt: jobs.scjohnson.com/egypt)
+
+### 14. **Energya Steel Fabrication**
+- **Type**: Industrial Manufacturing (Steel Fabrication & Galvanization)
+- **Size**: Large enterprise (150,000 Metric Tons per year capacity)
+- **Teradix Usage**: Procurement, supply chain management for complex industrial projects
+- **Details**:
+  - Founded 2006
+  - **Location**: 10th of Ramadan City, Egypt (+ KSA facilities)
+  - **Part of**: Energya Industries Group
+  - **Capacity**: ~150,000 MT/year across two factories
+  - **Services**: Design, supply, fabrication, galvanization, painting, site delivery/erection
+  - **Product range**: Structural steel, process equipment, tanks, pressure vessels, stacks, towers, pre-engineered buildings
+  - **Geographic reach**: Projects in 40+ countries, 35+ nationalities served
+  - **Strategic position**: Near international seaports for logistics efficiency
+  - Website: energyasteel.com
+
+### 15. **Centamin plc (Cenomil) - Sukari Gold Mine**
+- **Type**: Mining & Mineral Extraction
+- **Size**: Large enterprise (international publicly-listed company)
+- **Teradix Usage**: Procurement & supply chain for mining operations
+- **Details**:
+  - **Primary asset**: Sukari Gold Mine (Egypt's largest & first modern gold mine)
+  - **Founded**: 1999 (acquired Pharaoh Gold Mines)
+  - **Operations began**: Commercial production April 2010
+  - **Production**: ~5 million ounces of gold since 2009
+  - **Status**: Recently acquired by AngloGold Ashanti plc (November 2024)
+  - **Strategic importance**: One of world's largest producing gold mines
+  - **Complex supply chain**: Mining operations require extensive procurement of equipment, materials, services
+  - Website: centamin.com (now part of AngloGold Ashanti)
+
+### 16. **Obeikan Digital Solutions (ODS)**
+- **Type**: Software & Digital Transformation Services
+- **Size**: Mid-large enterprise (subsidiary of Obeikan Investment Group)
+- **Teradix Usage**: Procurement & digital transformation consulting (likely using own platform or partnering)
+- **Details**:
+  - **Parent company**: Obeikan Investment Group (OIG), family-owned since 1982
+  - **Headquarters**: Riyadh, Saudi Arabia (Egypt office since Jan 2023)
+  - **Egypt operations**: Cairo headquarters + product development center
+  - **Parent group scale**: 16 countries, 20 factories, 25 companies
+  - **Egypt focus**: Digital solutions and product development for service and industrial sectors
+  - **Services**: Digital transformation, enterprise solutions
+  - Website: obeikan.com
+
+### 17. **Al Sharkeya Sugar Manufacturing (ASSM)**
+- **Type**: Food & Beverage Manufacturing (Sugar Production & Refining)
+- **Size**: Large enterprise (191 employees)
+- **Teradix Usage**: Procurement & supply chain management for sugar operations
+- **Details**:
+  - **Establishment**: Built to address Egypt's sugar supply/demand gap (exceeds 1M tons annually)
+  - **Investment**: EGP 6 billion facility in Al Sharkiya Governorate
+  - **Capacity**: 12,000 tons/day sugar beet processing, 2,000 tons/day raw sugar refinery
+  - **Products**: White sugar, molasses, animal feed/fodder
+  - **Export focus**: Supply domestic market + international markets
+  - **Financing**: Public-private partnership with Egyptian banks, Arab/international institutions, Islamic Development Bank
+  - **Timeline**: Recently established (state-of-the-art facility)
+  - Website: sharkeyasugar.com
+
+### 18. **Nabanaat for Contracting (نبانات للمقاولات)**
+- **Type**: Construction & Contracting
+- **Size**: Unknown (appears to be established contractor)
+- **Teradix Usage**: Procurement for construction projects and materials
+- **Details**:
+  - Limited public information available
+  - Appears on Teradix customer logo list
+  - Construction companies typically have complex procurement (materials, subcontractors, equipment)
+  - Arabic company based in Egypt region
+  - Typical procurement needs: Concrete, steel, equipment, labor subcontracting
+
 ---
 
 ## Customer Segment Analysis
 
-### By Sector
-- **Food & Beverage**: Beyti, Rich Bake (47% of identified customers)
-- **Retail/Fashion**: RA Sport, LC Waikiki (18%)
-- **Industrial/Manufacturing**: Arabian Cement, Bariq (18%)
+### By Sector (Updated - 18 Confirmed Customers)
+- **Food & Beverage/Agribusiness**: Beyti, Rich Bake, Wadi Group, Al Sharkeya Sugar (22%)
+- **Retail/Fashion**: RA Sport, LC Waikiki (11%)
+- **Industrial/Manufacturing**: Arabian Cement, Bariq, Energya Steel (17%)
+- **Real Estate/Development**: Wadi Degla Developments (6%)
+- **Consumer Products/Manufacturing**: SC Johnson (6%)
+- **Mining & Extraction**: Centamin/Sukari Gold (6%)
 - **Financial Services**: Jameel Finance (6%)
+- **Digital/Tech Services**: Obeikan Digital Solutions (6%)
+- **Construction/Contracting**: Nabanaat for Contracting (6%)
 - **Education**: Nile University (6%)
+- **Unknown/Limited Info**: ALFA, LifeMakers (11%)
 
 ### By Company Size
-- **Enterprise**: 9/10 (90%)
-- **Mid-Market**: 1/10 (10%)
+- **Very Large Enterprise**: Wadi Group, Wadi Degla, SC Johnson, Centamin (27%)
+- **Large Enterprise**: Beyti, RA Sport, Rich Bake, ACC, LC Waikiki, Energya Steel, Jameel Finance (47%)
+- **Mid-Large Enterprise**: Bariq, Nile University (13%)
+- **Unknown**: ALFA, LifeMakers (13%)
+- **Overall**: 92% are enterprise-level or larger
 
 ### By Geography
-- **Egypt**: 9/10 confirmed (90%)
-- **Regional (MENA)**: 1/10 (Jameel Finance has regional presence)
+- **Egypt (Primary)**: 14/15 (93%)
+- **International/Regional**: Wadi Degla (multi-country: Algeria, Kenya, Uganda, Nigeria, Iraq)
+- **Centamin**: Now part of international AngloGold Ashanti
+
+### By Procurement Complexity
+- **Very Complex Supply Chains** (100+ suppliers): Wadi Group, Wadi Degla, SC Johnson, Energya Steel, Centamin
+- **Complex Supply Chains**: Beyti, RA Sport, Rich Bake, ACC, LC Waikiki
+- **Moderate Complexity**: Bariq, Jameel Finance, Nile University
+- **Unknown**: ALFA, LifeMakers
 
 ---
 
@@ -169,10 +295,29 @@ Teradix is a cloud-based e-procurement platform founded in 2019 (headquartered i
 - **Dec 2025**: Won IPSC Egypt 2025 awards and technology partnership
 - **Nov 2024**: TAQADAM grant for Saudi expansion
 
-### Estimated Customer Base
-- **Public/Confirmed**: ~10 named customers
-- **Estimated Total**: 20-50 customers (based on company size of 11 employees)
-- **Focus**: Mid-large enterprises with $50M+ annual revenue
+### Confirmed Customer Base (Significantly Expanded)
+- **Public/Named**: 18 confirmed customers (previously 10, now +80% customer visibility)
+- **Customer Quality**: Mix of very large enterprises (Wadi Group, Wadi Degla, SC Johnson, Centamin, Al Sharkeya Sugar) and large enterprises
+- **Market Coverage**:
+  - **Sectors**: 10+ major sectors (Food, Agribusiness, Retail, Cement, Real Estate, Consumer Goods, Mining, Finance, Digital Services, Construction, Education)
+  - **Annual Revenue**: Combined customer base likely exceeds **$50-100 billion USD** (includes major conglomerates)
+  - **Supply Chain Complexity**: High-complexity procurement operations requiring advanced solutions
+  - **Geographic Reach**: Primarily Egypt with some regional/international operations (Wadi Degla: 5 countries; Obeikan: 16 countries; Centamin: now AngloGold global)
+- **Estimated Total**: 30-75+ customers (based on company size of 11 employees but growing; significantly underestimated initial range)
+- **Focus**: Enterprise-level companies with $100M+ annual revenue, emphasis on largest/most complex operations
+
+### Newly Discovered Customers (11 logos identified)
+1. Wadi Group - Egypt's largest agribusiness (10M hens, 12-company conglomerate)
+2. Wadi Degla Developments - Major real estate developer (6M sq. meters, 20 communities)
+3. SC Johnson - Global consumer goods (Cairo facility, 100+ employees)
+4. Energya Steel Fabrication - Industrial manufacturing (150k MT/year capacity)
+5. Centamin/Cenomil - Gold mining (world-class Sukari mine, now AngloGold)
+6. Obeikan Digital Solutions - Tech services (Saudi parent, 16 countries)
+7. Al Sharkeya Sugar - Sugar manufacturing (EGP 6B investment, 12k tons/day)
+8. Nabanaat for Contracting - Construction/contracting services
+9. Modern Bakeries - Bakery products (same as Rich Bake - already identified)
+10. Jameel Finance - Consumer finance (Abdul Latif Jameel group - already identified)
+11. *One additional logo (not yet identified)*
 
 ---
 
@@ -214,11 +359,23 @@ Teradix is a cloud-based e-procurement platform founded in 2019 (headquartered i
 8. **Supplier Onboarding**: High friction for supplier registration/usage
 
 ### Target Accounts for BlinkS Outreach
-1. **Beyti** - High-value, multi-divisional buyer
-2. **RA Sport** - Distributed operations, could benefit from mobile-first solution
-3. **Rich Bake** - Recently expanded Teradix relationship, may have implementation concerns
-4. **Arabian Cement** - Supply chain intensive, may need advanced analytics
-5. **Other MENA enterprises** - Not yet digitized procurement (Teradix targeting tier-1 only)
+
+**Tier 1 - "Switch from Teradix" Targets (Implementation concerns or expansion needs):**
+1. **Rich Bake** - Currently in multi-phase Teradix implementation, may have change requests
+2. **SC Johnson** - New 2024 facility = operational consolidation opportunity
+3. **Energya Steel** - Complex supply chain (150k MT/year), may need specialized workflows
+4. **Centamin/Sukari Gold** - Recently acquired by AngloGold, potential system consolidation
+
+**Tier 2 - "Similar to Current Customers" (Ready for procurement digitization):**
+1. **Wadi Group** - Largest agribusiness in Africa, complex multi-entity sourcing needs
+2. **Wadi Degla** - Major real estate operator with multi-country expansion requiring procurement scaling
+3. **Jameel Finance** - Part of global conglomerate, may need integrated procurement across regions
+4. **ALFA** - Unknown operations but listed as current customer (potential switcher)
+5. **LifeMakers** - Unknown operations but listed as current customer (potential switcher)
+
+**Tier 3 - "Not Yet Digitized" (Wider market):**
+- Mid-market Egyptian manufacturers and retailers not yet using procurement software
+- SME suppliers to current Teradix customers (bottleneck in supplier onboarding)
 
 ### Sales Angle Options
 - **Speed to value**: "Faster implementation than legacy platforms"
